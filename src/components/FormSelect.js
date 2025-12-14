@@ -1,7 +1,7 @@
 // components/FormSelect.js
 "use client";
 import { useState, useEffect } from "react";
-import { Combobox, ComboboxButton, ComboboxInput, ComboboxOptions } from "@headlessui/react";
+import { Combobox, ComboboxButton, ComboboxInput, ComboboxOption, ComboboxOptions } from "@headlessui/react";
 import { CheckIcon, ChevronUpDownIcon } from "@heroicons/react/20/solid";
 
 export default function FormSelect({
@@ -74,7 +74,7 @@ export default function FormSelect({
               </div>
             ) : (
               filteredOptions.map((option) => (
-                <Combobox.Option
+                <ComboboxOption
                   key={option.codigo}
                   value={option}
                   className={({ active }) =>
@@ -107,7 +107,7 @@ export default function FormSelect({
                       ) : null}
                     </>
                   )}
-                </Combobox.Option>
+                </ComboboxOption>
               ))
             )}
           </ComboboxOptions>
